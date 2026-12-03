@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADHIRA 2K26 — Rota Cultural Fest | Application &amp; Official Rule Book</title>
+  <meta name="description" content="Official cultural fest portal and application submission for ADHIRA 2K26 — Rota Cultural Fest organized by Rotaract Club of Parvathy's Arts and Science College, Rotary International District 3000 on 19.12.2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient stage canvas -->
+  <canvas id="gold-particles" aria-hidden="true"></canvas>
+  <div class="stage-glow stage-glow-top" aria-hidden="true"></div>
+  <div class="stage-glow stage-glow-side" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-lockup">
+        <img src="assets/adhira-logo.jpg" alt="ADHIRA 2K26 Logo" class="nav-logo" />
+        <div class="brand-text">
+          <span class="brand-title">ADHIRA 2K26</span>
+          <span class="brand-sub">Rota Cultural Fest</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#events">Events (14)</a>
+        <a href="#rules">Rule Book</a>
+        <a href="#apply">Apply &amp; Pay</a>
+        <a href="#organisers">Committee</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="open-desk-btn" title="View submitted applications">
+          <span>My Applications</span>
+          <span class="badge-count" id="submissions-count">0</span>
+        </button>
+        <a href="#apply" class="btn btn-gold btn-sm">Register • ₹249</a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#events">14 Cultural Events</a>
+      <a href="#rules">Participant Rule Book</a>
+      <a href="#apply">Application Submission &amp; UPI QR</a>
+      <a href="#organisers">Organising Committee</a>
+      <a href="assets/ADHIRA-2K26-Rulebook.pdf" download>Download Rule Book PDF</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-container">
+        <div class="rotary-banner" role="region" aria-label="Organising Bodies">
+          <span class="rotary-pill">Rotary International District 3000</span>
+          <span class="rotary-sep">•</span>
+          <span class="rotary-pill">Rotaract District Organization 2026–27</span>
+          <span class="rotary-sep">•</span>
+          <span class="rotary-pill">Rotaract Club of Parvathy's Arts and Science College</span>
+          <span class="rotary-parent">(Parented Club: Rotary Club of Dindigul Midtown)</span>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-logo-frame">
+            <div class="crown-aura" aria-hidden="true"></div>
+            <img src="assets/adhira-logo.jpg" alt="ADHIRA 2K26 Rota Cultural Fest Official Logo" class="hero-logo" />
+          </div>
+
+          <p class="hero-tagline">LET'S CELEBRATE TALENT • CULTURE • UNITY</p>
+          <p class="hero-lead">
+            Zonal Cultural Fest bringing together 14 electrifying competitions across fine arts, stage craft, dance, music, fashion, and culinary creativity. Submit your application online, scan the official UPI QR to complete your ₹249 registration, and generate your instant participant pass.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#apply" class="btn btn-gold btn-lg">
+              <span>Submit Application Now</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#events" class="btn btn-outline btn-lg">Explore 14 Events &amp; Rubrics</a>
+            <a href="assets/ADHIRA-2K26-Rulebook.pdf" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>Official Rule Book PDF</span>
+            </a>
+          </div>
+
+          <!-- Key Event Strip -->
+          <div class="hero-meta-grid">
+            <div class="meta-card">
+              <span class="meta-label">Festival Date</span>
+              <strong class="meta-value mono">19.12.2026</strong>
+              <span class="meta-note">Report 15 mins prior</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Venue</span>
+              <strong class="meta-value">Parvathy's Arts &amp; Science College</strong>
+              <span class="meta-note">Zonal Cultural Arena</span>
+            </div>
+            <div class="meta-card meta-card-highlight">
+              <span class="meta-label">Registration Fee</span>
+              <strong class="meta-value mono">₹249</strong>
+              <span class="meta-note">UPI QR Scan &amp; Submit</span>
+            </div>
+            <div class="meta-card">
+              <span class="meta-label">Countdown to Stage</span>
+              <strong class="meta-value mono" id="countdown-display">Loading…</strong>
+              <span class="meta-note">19 Dec 2026 • 09:00 AM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14 Cultural Events Section -->
+    <section class="section" id="events">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Official Competition Lineup</span>
+            <h2 class="section-title">14 Cultural Events &amp; Judging Rubrics</h2>
+            <p class="section-desc">
+              Every competition follows the official ADHIRA 2K26 Participant Rule Book (100-mark judging scale). Click any event to inspect its rules and mark distribution, or pre-fill your application directly.
+            </p>
+          </div>
+          <div class="event-search-wrap">
+            <input type="search" id="event-search" class="search-input" placeholder="Search event (e.g. Dance, Mime, Mehandi)…" aria-label="Search events" />
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter competitions">
+          <button type="button" class="filter-chip active" data-filter="all">All Events (14)</button>
+          <button type="button" class="filter-chip" data-filter="art">Fine Arts &amp; Craft (5)</button>
+          <button type="button" class="filter-chip" data-filter="stage">Stage &amp; Performing (6)</button>
+          <button type="button" class="filter-chip" data-filter="team">Team Events (5)</button>
+          <button type="button" class="filter-chip" data-filter="solo">Individual Events (9)</button>
+        </div>
+
+        <div class="events-grid" id="events-grid">
+          <!-- Populated dynamically from official PDF dataset in app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- General Rules & Organiser Instructions -->
+    <section class="section section-alt" id="rules">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Participant Rule Book</span>
+            <h2 class="section-title">General Rules &amp; Festival Charter</h2>
+            <p class="section-desc">
+              All participants must carry their valid college identity card and adhere to the official regulations set by the ADHIRA 2K26 Cultural Fest Organising Committee.
+            </p>
+          </div>
+          <a href="assets/ADHIRA-2K26-Rulebook.pdf" download class="btn btn-outline">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Download Full PDF</span>
+          </a>
+        </div>
+
+        <div class="rulebook-tabs" role="tablist">
+          <button type="button" class="rb-tab active" data-tab="general-rules">General Rules (10)</button>
+          <button type="button" class="rb-tab" data-tab="organiser-rules">Instructions for Organisers (8)</button>
+          <button type="button" class="rb-tab" data-tab="important-note">Important Note &amp; Committee Check</button>
+        </div>
+
+        <div class="rb-panel active" id="tab-general-rules">
+          <div class="rules-grid">
+            <div class="rule-item"><span class="rule-num">01</span><p>Participants must register before the commencement of the event.</p></div>
+            <div class="rule-item"><span class="rule-num">02</span><p>Participants must report to the respective event venue at least 15 minutes before the scheduled time.</p></div>
+            <div class="rule-item"><span class="rule-num">03</span><p>Participants must carry their valid college identity card.</p></div>
+            <div class="rule-item"><span class="rule-num">04</span><p>Participants must maintain discipline and decorum throughout the festival.</p></div>
+            <div class="rule-item"><span class="rule-num">05</span><p>Offensive, discriminatory, vulgar or disrespectful content is strictly prohibited.</p></div>
+            <div class="rule-item"><span class="rule-num">06</span><p>Participants must follow the instructions of the event coordinators and organising committee.</p></div>
+            <div class="rule-item"><span class="rule-num">07</span><p>Any form of malpractice, damage to property or misconduct may lead to disqualification.</p></div>
+            <div class="rule-item"><span class="rule-num">08</span><p>Participants must bring their own materials wherever specified in the event rules.</p></div>
+            <div class="rule-item"><span class="rule-num">09</span><p>Latecomers may not be permitted to participate once the event has commenced.</p></div>
+            <div class="rule-item"><span class="rule-num">10</span><p>The judges' decision will be final, subject to the festival committee's rules on event administration.</p></div>
+          </div>
+        </div>
+
+        <div class="rb-panel" id="tab-organiser-rules">
+          <div class="rules-grid">
+            <div class="rule-item"><span class="rule-num">01</span><p>Appoint a separate event coordinator and judging panel for each event.</p></div>
+            <div class="rule-item"><span class="rule-num">02</span><p>Maintain participant registration and attendance records.</p></div>
+            <div class="rule-item"><span class="rule-num">03</span><p>Communicate event venue, reporting time, duration and material requirements in advance.</p></div>
+            <div class="rule-item"><span class="rule-num">04</span><p>Ensure that judging criteria and scoring sheets are available to judges before the event.</p></div>
+            <div class="rule-item"><span class="rule-num">05</span><p>Arrange the required venue, equipment, safety measures and basic facilities.</p></div>
+            <div class="rule-item"><span class="rule-num">06</span><p>Verify scores before announcing results.</p></div>
+            <div class="rule-item"><span class="rule-num">07</span><p>Refer disputes or requests for clarification to the Cultural Fest Organising Committee.</p></div>
+            <div class="rule-item"><span class="rule-num">08</span><p>Announce any changes to timings or rules to all affected participants as early as possible.</p></div>
+          </div>
+        </div>
+
+        <div class="rb-panel" id="tab-important-note">
+          <div class="charter-cards">
+            <div class="charter-card">
+              <h3>Important Note</h3>
+              <p>The decision of the judges and the Cultural Fest Organising Committee shall be final. All participants are expected to maintain discipline, sportsmanship, mutual respect and a spirit of unity throughout ADHIRA 2K26.</p>
+              <div class="charter-motto">LET'S CELEBRATE TALENT • CULTURE • UNITY!</div>
+            </div>
+            <div class="charter-card">
+              <h3>Editorial / Organising Committee Check</h3>
+              <p>Before circulation, the organising committee confirms proposed team sizes, performance durations, materials to be provided, permitted music/file formats, event-specific safety arrangements and judging criteria. Any approved changes are communicated to all participants before the event.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application Submission & UPI QR Payment Section -->
+    <section class="section" id="apply">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Official Registration Desk</span>
+            <h2 class="section-title">Application Submission &amp; UPI Payment</h2>
+            <p class="section-desc">
+              Complete your participant profile, select your event(s), add team members where applicable, scan the official ₹249 UPI QR code, and upload your transaction reference to receive your ADHIRA 2K26 E-Pass.
+            </p>
+          </div>
+        </div>
+
+        <div class="apply-layout">
+          <!-- Left: Application Form -->
+          <form id="application-form" class="apply-form-card" novalidate>
+            <div class="form-progress">
+              <div class="fp-step active"><span>1</span> Participant Info</div>
+              <div class="fp-step active"><span>2</span> Event &amp; Team</div>
+              <div class="fp-step active"><span>3</span> QR Payment Proof</div>
+            </div>
+
+            <!-- Block 1: Participant Details -->
+            <div class="form-block">
+              <h3 class="form-block-title">1. Participant / Team Lead Details</h3>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fullName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="fullName" name="fullName" required placeholder="Enter full name" />
+                </div>
+                <div class="field">
+                  <label for="collegeName">College / Institution Name <span class="req">*</span></label>
+                  <input type="text" id="collegeName" name="collegeName" required placeholder="e.g. Parvathy's Arts and Science College" />
+                </div>
+                <div class="field">
+                  <label for="department">Department &amp; Year <span class="req">*</span></label>
+                  <input type="text" id="department" name="department" required placeholder="e.g. B.Sc. Computer Science — III Year" />
+                </div>
+                <div class="field">
+                  <label for="collegeId">College Roll / ID Number <span class="req">*</span></label>
+                  <input type="text" id="collegeId" name="collegeId" required placeholder="Valid College ID required at venue" />
+                </div>
+                <div class="field">
+                  <label for="phone">WhatsApp / Mobile Number <span class="req">*</span></label>
+                  <input type="tel" id="phone" name="phone" required pattern="[0-9+\-\s]{10,15}" placeholder="10-digit mobile number" />
+                </div>
+                <div class="field">
+                  <label for="email">Email Address <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" required placeholder="you@example.com" />
+                </div>
+                <div class="field">
+                  <label for="rotaractStatus">Participation Affiliation</label>
+                  <select id="rotaractStatus" name="rotaractStatus">
+                    <option value="College Student">College Student Participant</option>
+                    <option value="Rotaractor (District 3000)">Rotaractor (RID 3000)</option>
+                    <option value="Rotaractor (Other District)">Rotaractor (Other District)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="clubName">Rotaract Club Name (if applicable)</label>
+                  <input type="text" id="clubName" name="clubName" placeholder="Optional club name" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Block 2: Event Selection & Dynamic Team Builder -->
+            <div class="form-block">
+              <h3 class="form-block-title">2. Select Cultural Event(s)</h3>
+              <p class="form-hint">Choose one primary competition (or multiple events). Team member fields and talent prompts appear automatically based on rulebook requirements.</p>
+
+              <div class="event-picker-grid" id="event-picker-grid">
+                <!-- Populated dynamically -->
+              </div>
+              <p class="field-error" id="event-error" hidden>Please select at least one cultural event.</p>
+
+              <!-- Dynamic Talent Prompt for "14. As You Like It" -->
+              <div class="dynamic-box" id="talent-box" hidden>
+                <div class="dynamic-box-head">
+                  <strong>14. As You Like It — Talent Declaration (Required by Rule #4)</strong>
+                  <span>3–5 mins • Individual</span>
+                </div>
+                <div class="field">
+                  <label for="customTalent">Specify Your Talent / Act <span class="req">*</span></label>
+                  <input type="text" id="customTalent" name="customTalent" placeholder="e.g. Magic, Mimicry, Stand-up Comedy, Instrumental, Poetry, Storytelling, Beatboxing" />
+                </div>
+              </div>
+
+              <!-- Dynamic Team Members Container -->
+              <div class="dynamic-box" id="team-box" hidden>
+                <div class="dynamic-box-head">
+                  <strong id="team-box-title">Team Roster</strong>
+                  <span id="team-box-limit"></span>
+                </div>
+                <p class="form-hint" id="team-box-note"></p>
+                <div id="team-members-list" class="team-members-list"></div>
+                <button type="button" class="btn btn-outline btn-sm" id="add-member-btn">+ Add Team Member</button>
+              </div>
+            </div>
+
+            <!-- Block 3: Payment Verification -->
+            <div class="form-block">
+              <h3 class="form-block-title">3. Payment Verification (₹249)</h3>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="utrNumber">UPI Transaction ID / UTR Number <span class="req">*</span></label>
+                  <input type="text" id="utrNumber" name="utrNumber" required minlength="6" placeholder="e.g. 634512894512" />
+                </div>
+                <div class="field">
+                  <label for="upiApp">Payment App Used</label>
+                  <select id="upiApp" name="upiApp">
+                    <option value="Google Pay (GPay)">Google Pay (GPay)</option>
+                    <option value="PhonePe">PhonePe</option>
+                    <option value="Paytm">Paytm</option>
+                    <option value="BHIM / Bank UPI">BHIM / Bank UPI</option>
+                    <option value="Other UPI App">Other UPI App</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field upload-field">
+                <label for="paymentScreenshot">Upload Payment Screenshot (Recommended)</label>
+                <div class="upload-dropzone" id="upload-dropzone">
+                  <input type="file" id="paymentScreenshot" accept="image/*" />
+                  <div class="upload-prompt" id="upload-prompt">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    <span>Click or drop UPI payment screenshot here (PNG / JPG)</span>
+                  </div>
+                  <div class="upload-preview" id="upload-preview" hidden>
+                    <img id="screenshot-thumb" alt="Payment screenshot preview" />
+                    <div>
+                      <strong id="screenshot-name"></strong>
+                      <button type="button" class="btn-link" id="remove-screenshot-btn">Remove</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="agreeRules" required />
+                <span>I confirm that I have read the <strong>ADHIRA 2K26 Participant Rule Book</strong>, will carry my valid college ID card, and accept that the judges' and Organising Committee's decision is final.</span>
+              </label>
+            </div>
+
+            <div class="form-footer">
+              <div class="fee-summary">
+                <span>Total Registration Fee</span>
+                <strong class="mono">₹249.00</strong>
+              </div>
+              <button type="submit" class="btn btn-gold btn-lg">
+                <span>Submit Application &amp; Generate Pass</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+              </button>
+            </div>
+            <p class="storage-note">
+              Note: Applications are stored locally in your browser's Application Desk for instant pass generation, printing, and CSV export.
+            </p>
+          </form>
+
+          <!-- Right: Official PDF QR Code Payment Card -->
+          <aside class="qr-aside">
+            <div class="qr-card">
+              <div class="qr-card-ribbon">SCAN TO PAY</div>
+              <div class="qr-payee">
+                <div class="qr-avatar" aria-hidden="true">GT</div>
+                <div>
+                  <span class="qr-payee-label">Official UPI Account</span>
+                  <strong class="qr-payee-name">Gowarthan Thala</strong>
+                </div>
+              </div>
+
+              <div class="qr-frame" id="qr-zoom-trigger" title="Click to enlarge QR Code">
+                <img src="assets/upi-qr.png" alt="Official ADHIRA 2K26 UPI QR Code for gowarthanthala5@oksbi" class="qr-image" />
+                <span class="qr-zoom-hint">Click to enlarge</span>
+              </div>
+
+              <div class="upi-id-box">
+                <span class="upi-label">UPI ID</span>
+                <div class="upi-copy-row">
+                  <code id="upi-id-text">gowarthanthala5@oksbi</code>
+                  <button type="button" class="btn btn-gold btn-xs" id="copy-upi-btn">Copy</button>
+                </div>
+              </div>
+
+              <div class="qr-fee-pill">
+                <span>Registration Fee</span>
+                <strong class="mono">₹249</strong>
+              </div>
+
+              <a href="upi://pay?pa=gowarthanthala5@oksbi&amp;pn=Gowarthan%20Thala&amp;am=249&amp;cu=INR&amp;tn=ADHIRA%202K26%20Registration" class="btn btn-outline btn-block">
+                Open in UPI App (₹249)
+              </a>
+
+              <p class="qr-footnote">
+                Scan with Google Pay, PhonePe, Paytm, or any UPI app. Enter your 12-digit UTR / Transaction ID in the form to complete your application.
+              </p>
+            </div>
+
+            <div class="quick-checklist-card">
+              <h4>Before You Submit</h4>
+              <ul>
+                <li>Carry your valid <strong>College Identity Card</strong> on 19.12.2026.</li>
+                <li>Report to your event venue <strong>15 minutes prior</strong> to schedule.</li>
+                <li>Solo Dance, Group Dance &amp; Fashion Parade music tracks must be brought in the specified format.</li>
+                <li>All artworks, mehndi, face painting &amp; fireless dishes require participants' own supplies (sheets provided for Painting &amp; Drawing).</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organising Committee & Venue -->
+    <section class="section section-alt" id="organisers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Leadership &amp; Coordination</span>
+            <h2 class="section-title">Organising Committee</h2>
+            <p class="section-desc">
+              Hosted by the Rotaract Club of Parvathy's Arts and Science College under Rotary International District 3000 (Rotaract District Organization 2026–27).
+            </p>
+          </div>
+        </div>
+
+        <div class="committee-grid">
+          <article class="committee-card">
+            <span class="role-badge">Event Chairman</span>
+            <h3>Rtr. A. Jelfiya Chrishina</h3>
+            <p>Overall Cultural Fest Leadership</p>
+          </article>
+          <article class="committee-card">
+            <span class="role-badge">Event Treasurer</span>
+            <h3>Rtr. S. Nagaveni</h3>
+            <p>Registrations &amp; Finance Desk</p>
+          </article>
+          <article class="committee-card">
+            <span class="role-badge">Event Secretary</span>
+            <h3>Rtr. Prasannakumar.M</h3>
+            <p>Scheduling &amp; Official Records</p>
+          </article>
+          <article class="committee-card">
+            <span class="role-badge">Club Co Ordinator</span>
+            <h3>S. Dharamaraj</h3>
+            <p>Club &amp; Campus Coordination</p>
+          </article>
+          <article class="committee-card">
+            <span class="role-badge">ZRR</span>
+            <h3>Rtr. U. Barath Raj</h3>
+            <p>Zonal Rotaract Representative</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/adhira-logo.jpg" alt="ADHIRA 2K26 Logo" class="footer-logo" />
+        <div>
+          <strong>ADHIRA 2K26 — ROTA CULTURAL FEST</strong>
+          <p>Parvathy's Arts and Science College • 19.12.2026 • Let's Celebrate Talent • Culture • Unity</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#events">Events</a>
+        <a href="#rules">Rule Book</a>
+        <a href="#apply">Apply Now</a>
+        <a href="assets/ADHIRA-2K26-Rulebook.pdf" target="_blank" rel="noopener">PDF Brochure</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Event Rules & Rubric Modal -->
+  <div class="modal-backdrop" id="event-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-event-title">
+      <button type="button" class="modal-close" id="close-event-modal" aria-label="Close modal">✕</button>
+      <div id="event-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Enlarged QR Modal -->
+  <div class="modal-backdrop" id="qr-modal" hidden>
+    <div class="modal-dialog modal-sm" role="dialog" aria-modal="true" aria-label="Enlarged UPI QR Code">
+      <button type="button" class="modal-close" id="close-qr-modal" aria-label="Close QR modal">✕</button>
+      <div class="qr-modal-content">
+        <span class="qr-card-ribbon">SCAN TO PAY • ₹249</span>
+        <h3>Gowarthan Thala</h3>
+        <img src="assets/upi-qr.png" alt="Enlarged UPI QR Code" class="qr-modal-img" />
+        <code class="mono">gowarthanthala5@oksbi</code>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Receipt / E-Pass Modal -->
+  <div class="modal-backdrop" id="pass-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="pass-title">
+      <button type="button" class="modal-close" id="close-pass-modal" aria-label="Close pass modal">✕</button>
+      <div id="pass-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Submitted Applications Desk Modal -->
+  <div class="modal-backdrop" id="desk-modal" hidden>
+    <div class="modal-dialog modal-lg" role="dialog" aria-modal="true" aria-labelledby="desk-title">
+      <button type="button" class="modal-close" id="close-desk-modal" aria-label="Close submissions desk">✕</button>
+      <div class="desk-header">
+        <div>
+          <span class="eyebrow">Local Browser Registry</span>
+          <h3 id="desk-title">Submitted Applications</h3>
+        </div>
+        <div class="desk-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="export-csv-btn">Export CSV</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="clear-submissions-btn">Clear All</button>
+        </div>
+      </div>
+      <div id="desk-list" class="desk-list"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
